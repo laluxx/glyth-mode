@@ -1,0 +1,16 @@
+#+TITLE: glyth-mode
+#+AUTHOR: Laluxx
+
+* Install
+
+Clone it
+#+begin_src shell
+git clone https://github.com/laluxx/glyth-mode ~/.config/emacs/lisp/glyth-mode
+#+end_src>
+
+Add to '~/.config/emacs/init.el'
+
+#+begin_src elisp
+(use-package glyth-mode
+  :load-path "~/.config/emacs/lisp/glyth-mode")
+#+end_src
